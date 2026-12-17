@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DeusOtiosusLore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8e50189882518f1bdfdcdd0d69d0267b49ef8523")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+41b848179f59ef0895d7828a990f3fa8ab5b91d4")]
 [assembly: System.Reflection.AssemblyProductAttribute("DeusOtiosusLore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DeusOtiosusLore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
