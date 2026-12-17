@@ -1,0 +1,111 @@
+﻿
+/* NAVIGATION BAR */
+
+.WikiNav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1b1b1b;
+    border-bottom: 2px solid #625747;
+    padding: 0 40px;
+    min-height: 65px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* LOGO */
+
+.NavLogo {
+    color: #d8bd87;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+/* NAVIGATION LINKS */
+
+.NavLinks {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+    .NavLinks a {
+        color: #d0cbc2;
+        text-decoration: none;
+        font-size: 16px;
+        transition: color 0.2s;
+    }
+
+        .NavLinks a:hover {
+            color: #d8bd87;
+        }
+
+/* DROPDOWN */
+
+.Dropdown {
+    position: relative;
+}
+
+.DropButton {
+    display: block;
+    padding: 24px 0;
+}
+
+.DropdownContent {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    max-height: 350px;
+    overflow-y: auto;
+    background-color: #222222;
+    border: 1px solid #625747;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.5);
+}
+
+    .DropdownContent a {
+        display: block;
+        padding: 12px 16px;
+        border-bottom: 1px solid #39342d;
+    }
+
+        .DropdownContent a:hover {
+            background-color: #38332c;
+        }
+
+/* SHOW DROPDOWN */
+
+.Dropdown:hover .DropdownContent,
+.Dropdown:focus-within .DropdownContent {
+    display: block;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .WikiNav {
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .NavLinks {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .DropButton {
+        padding: 10px 0;
+    }
+
+    .DropdownContent {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
