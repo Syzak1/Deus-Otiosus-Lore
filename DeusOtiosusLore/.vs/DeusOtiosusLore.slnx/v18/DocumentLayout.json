@@ -13,14 +13,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|h:\\assignments5\\gimm 480\\specialtopics\\deus otiosus lore\\deusotiosuslore\\deusotiosuslore\\characters\\ixekios.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|solutionrelative:deusotiosuslore\\characters\\ixekios.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|h:\\assignments5\\gimm 480\\specialtopics\\deus otiosus lore\\deusotiosuslore\\deusotiosuslore\\characters\\koruce.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|solutionrelative:deusotiosuslore\\characters\\koruce.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|h:\\assignments5\\gimm 480\\specialtopics\\deus otiosus lore\\deusotiosuslore\\deusotiosuslore\\characters\\pextris.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|solutionrelative:deusotiosuslore\\characters\\pextris.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -44,30 +36,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
               "WhenOpened": "2026-12-17T04:23:57.845Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Pextris.html",
-              "DocumentMoniker": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\Characters\\Pextris.html",
-              "RelativeDocumentMoniker": "DeusOtiosusLore\\Characters\\Pextris.html",
-              "ToolTip": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\Characters\\Pextris.html",
-              "RelativeToolTip": "DeusOtiosusLore\\Characters\\Pextris.html",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-12-16T03:11:56.902Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Koruce.html",
-              "DocumentMoniker": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\Characters\\Koruce.html",
-              "RelativeDocumentMoniker": "DeusOtiosusLore\\Characters\\Koruce.html",
-              "ToolTip": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\Characters\\Koruce.html",
-              "RelativeToolTip": "DeusOtiosusLore\\Characters\\Koruce.html",
-              "ViewState": "AgIAACcAAADACYhJuCguwD0AAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-12-16T03:01:26.83Z"
             },
             {
               "$type": "Document",
