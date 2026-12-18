@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|h:\\assignments5\\gimm 480\\specialtopics\\deus otiosus lore\\deusotiosuslore\\deusotiosuslore\\story.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|solutionrelative:deusotiosuslore\\story.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|h:\\assignments5\\gimm 480\\specialtopics\\deus otiosus lore\\deusotiosuslore\\deusotiosuslore\\lore.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|solutionrelative:deusotiosuslore\\lore.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|h:\\assignments5\\gimm 480\\specialtopics\\deus otiosus lore\\deusotiosuslore\\deusotiosuslore\\story.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|solutionrelative:deusotiosuslore\\story.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|h:\\assignments5\\gimm 480\\specialtopics\\deus otiosus lore\\deusotiosuslore\\deusotiosuslore\\characters\\ixekios.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -42,17 +42,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "story.html",
               "DocumentMoniker": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\story.html",
               "RelativeDocumentMoniker": "DeusOtiosusLore\\story.html",
               "ToolTip": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\story.html",
               "RelativeToolTip": "DeusOtiosusLore\\story.html",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAswEkAAABoAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswDEAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
               "WhenOpened": "2026-12-17T04:23:57.845Z",
               "EditorCaption": ""
@@ -119,13 +119,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "lore.html",
               "DocumentMoniker": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\lore.html",
               "RelativeDocumentMoniker": "DeusOtiosusLore\\lore.html",
               "ToolTip": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\lore.html",
               "RelativeToolTip": "DeusOtiosusLore\\lore.html",
-              "ViewState": "AgIAAFUAAAAAAAAAAAAswIIAAAA/AAAAAAAAAA==",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFEAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
               "WhenOpened": "2026-12-16T02:52:56.496Z",
               "EditorCaption": ""
@@ -140,8 +140,7 @@
               "RelativeToolTip": "DeusOtiosusLore\\Characters\\Ixekios.html",
               "ViewState": "AgIAAAIAAAAAAAAAAAAswAMAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-12-16T02:48:46.441Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T02:48:46.441Z"
             }
           ]
         }
