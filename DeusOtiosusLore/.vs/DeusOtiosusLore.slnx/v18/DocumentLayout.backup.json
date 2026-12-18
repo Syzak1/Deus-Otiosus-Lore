@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|h:\\assignments5\\gimm 480\\specialtopics\\deus otiosus lore\\deusotiosuslore\\deusotiosuslore\\characters\\multacebolthore.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|solutionrelative:deusotiosuslore\\characters\\multacebolthore.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|h:\\assignments5\\gimm 480\\specialtopics\\deus otiosus lore\\deusotiosuslore\\deusotiosuslore\\characters\\vaeukenifilis.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|solutionrelative:deusotiosuslore\\characters\\vaeukenifilis.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|h:\\assignments5\\gimm 480\\specialtopics\\deus otiosus lore\\deusotiosuslore\\deusotiosuslore\\characters\\netchstfalume.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|solutionrelative:deusotiosuslore\\characters\\netchstfalume.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|h:\\assignments5\\gimm 480\\specialtopics\\deus otiosus lore\\deusotiosuslore\\deusotiosuslore\\lore.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -23,16 +31,8 @@
       "RelativeMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|solutionrelative:deusotiosuslore\\characters\\koruce.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|h:\\assignments5\\gimm 480\\specialtopics\\deus otiosus lore\\deusotiosuslore\\deusotiosuslore\\characters\\netchstfalume.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|solutionrelative:deusotiosuslore\\characters\\netchstfalume.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|h:\\assignments5\\gimm 480\\specialtopics\\deus otiosus lore\\deusotiosuslore\\deusotiosuslore\\characters\\pextris.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|solutionrelative:deusotiosuslore\\characters\\pextris.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|h:\\assignments5\\gimm 480\\specialtopics\\deus otiosus lore\\deusotiosuslore\\deusotiosuslore\\characters\\multacebolthore.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{676A3A16-40D2-F255-0262-268E9FC47452}|DeusOtiosusLore\\DeusOtiosusLore.csproj|solutionrelative:deusotiosuslore\\characters\\multacebolthore.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,23 +42,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "story.html",
               "DocumentMoniker": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\story.html",
               "RelativeDocumentMoniker": "DeusOtiosusLore\\story.html",
               "ToolTip": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\story.html",
               "RelativeToolTip": "DeusOtiosusLore\\story.html",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAswDEAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswDEAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-12-17T04:23:57.845Z"
+              "WhenOpened": "2026-12-17T04:23:57.845Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Pextris.html",
               "DocumentMoniker": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\Characters\\Pextris.html",
               "RelativeDocumentMoniker": "DeusOtiosusLore\\Characters\\Pextris.html",
@@ -70,44 +71,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "NetchstFalume.html",
               "DocumentMoniker": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\Characters\\NetchstFalume.html",
               "RelativeDocumentMoniker": "DeusOtiosusLore\\Characters\\NetchstFalume.html",
               "ToolTip": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\Characters\\NetchstFalume.html",
               "RelativeToolTip": "DeusOtiosusLore\\Characters\\NetchstFalume.html",
-              "ViewState": "AgIAADIAAAAAAAAAAAAswAYAAAA5AAAAAAAAAA==",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAswHUAAABSAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-12-16T03:07:45.42Z"
+              "WhenOpened": "2026-12-16T03:07:45.42Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 0,
               "Title": "MultaceBolthore.html",
               "DocumentMoniker": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\Characters\\MultaceBolthore.html",
               "RelativeDocumentMoniker": "DeusOtiosusLore\\Characters\\MultaceBolthore.html",
               "ToolTip": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\Characters\\MultaceBolthore.html",
               "RelativeToolTip": "DeusOtiosusLore\\Characters\\MultaceBolthore.html",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAswAYAAAA5AAAAAAAAAA==",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswAYAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-12-16T03:04:33.333Z"
+              "WhenOpened": "2026-12-16T03:04:33.333Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "VaeukeNifilis.html",
               "DocumentMoniker": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\Characters\\VaeukeNifilis.html",
               "RelativeDocumentMoniker": "DeusOtiosusLore\\Characters\\VaeukeNifilis.html",
               "ToolTip": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\Characters\\VaeukeNifilis.html",
               "RelativeToolTip": "DeusOtiosusLore\\Characters\\VaeukeNifilis.html",
-              "ViewState": "AgIAADkAAAAAAAAAAAAAAFMAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAFMAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
               "WhenOpened": "2026-12-16T03:03:23.563Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "Koruce.html",
               "DocumentMoniker": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\Characters\\Koruce.html",
               "RelativeDocumentMoniker": "DeusOtiosusLore\\Characters\\Koruce.html",
@@ -119,20 +122,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "lore.html",
               "DocumentMoniker": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\lore.html",
               "RelativeDocumentMoniker": "DeusOtiosusLore\\lore.html",
               "ToolTip": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\lore.html",
               "RelativeToolTip": "DeusOtiosusLore\\lore.html",
-              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFEAAAA7AAAAAAAAAA==",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAswGQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
               "WhenOpened": "2026-12-16T02:52:56.496Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Ixekios.html",
               "DocumentMoniker": "H:\\Assignments5\\GIMM 480\\SpecialTopics\\Deus Otiosus Lore\\DeusOtiosusLore\\DeusOtiosusLore\\Characters\\Ixekios.html",
               "RelativeDocumentMoniker": "DeusOtiosusLore\\Characters\\Ixekios.html",
